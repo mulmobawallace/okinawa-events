@@ -29,7 +29,7 @@ window.EVENTS = [
     price: "要確認",
     tags: ["動物", "体験"],
     summary: "クイズラリーやナイトズーなど、1か月間いろいろな企画がある秋のイベント。",
-    url: "https://www.walkerplus.com/event/ar1047e621760/"
+    url: "https://www.okzm.jp/event/5373/"
   },
   {
     id: "koza-sports-2026",
@@ -115,13 +115,28 @@ window.EVENTS = [
     id: "southeast-botanical-illumi-2026",
     lat: 26.37602, lng: 127.80677,
     title: "東南植物楽園 イルミネーション",
-    start: "2026-10-23", end: "2027-05-23",
-    status: "tentative",
+    start: "2026-10-24", end: "2027-05-23",
+    status: "confirmed",
     area: "中部", city: "沖縄市", venue: "東南植物楽園",
     price: "有料",
+    age: "3歳以下は無料（4〜14歳は小人料金）",
     tags: ["イルミネーション", "花"],
-    summary: "南国の植物を彩る県内最大級のイルミネーション。新エリアでは巨大ジンベエザメと記念撮影も。会期は公式で要確認。",
-    url: "https://www.his-j.com/okinawa/op/activity/detail/?opid=1354"
+    summary: "南国の植物を彩る県内最大級のイルミネーション。光でできた巨大ジンベエザメやレーザーショーも。点灯は17時から。",
+    url: "https://www.southeast-botanical.jp/illumination/"
+  },
+  {
+    id: "southeast-botanical-xmas-2026",
+    lat: 26.37602, lng: 127.80677,
+    title: "東南植物楽園 クリスマス・年末年始 Special Night 2026-2027",
+    start: "2026-12-19", end: "2027-01-11",
+    dateText: "2026年12月19日〜2027年1月3日、1月9日〜11日",
+    status: "confirmed",
+    area: "中部", city: "沖縄市", venue: "東南植物楽園",
+    price: "有料",
+    age: "3歳以下は無料（期間中は1DAY料金）",
+    tags: ["イルミネーション", "花火"],
+    summary: "イルミネーションに加えて、炎と光のステージショーなどがある冬の特別期間。12/24〜27は花火とレーザーショーも。",
+    url: "https://www.southeast-botanical.jp/christmas_newyear/"
   },
   {
     id: "urasoe-xmas-tree-2026",
@@ -139,16 +154,15 @@ window.EVENTS = [
   {
     id: "kodomonokuni-xmas-2026",
     lat: 26.32698, lng: 127.8026,
-    title: "沖縄こどもの国 クリスマスファンタジー",
+    title: "第31回 沖縄こどもの国 クリスマスファンタジー",
     start: "2026-12-19", end: "2026-12-31",
-    dateText: "例年12月下旬（2025年は12/20〜31）",
-    status: "tentative",
+    status: "confirmed",
     area: "中部", city: "沖縄市", venue: "沖縄こどもの国",
     price: "一部有料",
-    age: "前回は15歳以下入場無料",
+    age: "中学生以下は入場無料（保護者同伴）。期間中は13時開園",
     tags: ["イルミネーション", "動物", "祭り"],
-    summary: "夜の動物園がイルミネーションで彩られる冬の恒例イベント。2026年の日程は公式発表を確認。",
-    url: "https://rurubu.jp/andmore/spot/20005846"
+    summary: "夜の園内がイルミネーションで彩られる冬の恒例イベント。レーザーショーや降雪ショーも。12/31は年越しカウントダウン。",
+    url: "https://www.xmas-fantasy.com/"
   },
   {
     id: "shurijo-shinshun-2027",
@@ -166,52 +180,50 @@ window.EVENTS = [
   {
     id: "yaedake-sakura-2027",
     title: "第49回 もとぶ八重岳桜まつり",
-    start: "2027-01-16", end: "2027-02-07",
-    dateText: "1月中旬〜2月上旬（予定）",
-    status: "tentative",
-    area: "北部", city: "本部町", venue: "八重岳桜の森公園",
+    start: "2027-01-16", end: "2027-01-31",
+    status: "confirmed",
+    area: "北部", city: "本部町", venue: "八重岳、八重岳桜の森公園ほか",
     price: "無料",
     tags: ["花", "祭り"],
-    summary: "日本一早い桜まつりのひとつ。約7,000本の寒緋桜が山道を彩る。",
-    url: "https://go-go-okinawa.com/3367/"
+    summary: "日本一早い桜まつりのひとつ。約7,000本の寒緋桜が山道を彩る。期間中は無料シャトルバスあり。",
+    url: "https://www.town.motobu.okinawa.jp/doc/2026111700026/"
   },
   {
     id: "ran-expo-2027",
     lat: 26.69378, lng: 127.87837,
     title: "第39回 沖縄国際洋蘭博覧会",
     start: "2027-01-23", end: "2027-01-31",
-    dateText: "1月23日〜31日（予定）",
-    status: "tentative",
-    area: "北部", city: "本部町", venue: "海洋博公園",
+    status: "confirmed",
+    area: "北部", city: "本部町", venue: "海洋博公園 美ら島植物園（熱帯ドリームセンター）",
     price: "有料",
+    age: "中学生以下は入館無料",
     tags: ["花"],
-    summary: "世界のらんが集まる博覧会。美ら海水族館とあわせて1日遊べる。",
-    url: "https://go-go-okinawa.com/3367/"
+    summary: "世界のらんが集まる、日本でいちばん歴史の長いラン展。美ら海水族館とあわせて1日遊べる。",
+    url: "https://oki-park.jp/kaiyohaku/newsrelease/detail/11333"
   },
   {
     id: "hana-shoku-2027",
     lat: 26.20296, lng: 127.67518,
     title: "おきなわ花と食のフェスティバル2027",
-    start: "2027-01-23", end: "2027-01-31",
-    dateText: "1月下旬（予定）",
-    status: "tentative",
-    area: "那覇", city: "那覇市", venue: "奥武山公園",
-    price: "無料",
+    start: "2027-01-30", end: "2027-01-31",
+    status: "confirmed",
+    area: "那覇", city: "那覇市", venue: "奥武山公園（例年の会場。2027年は公式で確認）",
+    price: "要確認",
     tags: ["花", "祭り"],
     summary: "県産の花と食が集まるお祭り。広い公園で子どもも遊びやすい。",
-    url: "https://go-go-okinawa.com/3367/"
+    url: "https://hana-shoku.okinawa/"
   },
   {
     id: "nakijin-sakura-2027",
     lat: 26.69105, lng: 127.93018,
-    title: "今帰仁グスク桜まつり",
+    title: "第20回 今帰仁グスク桜まつり",
     start: "2027-01-30", end: "2027-02-07",
     status: "confirmed",
     area: "北部", city: "今帰仁村", venue: "今帰仁城跡（世界遺産）",
     price: "有料",
     tags: ["花", "伝統文化", "祭り"],
     summary: "世界遺産のグスクに咲く寒緋桜。夜はライトアップも。",
-    url: "https://www.nakijinson.jp/calendar.php"
+    url: "https://www.nakijinson.jp/news.php?id=332"
   },
   {
     id: "nago-sakura-2027",
