@@ -274,5 +274,16 @@ window.EVENTS = [
     tags: ["伝統文化", "祭り"],
     summary: "爬竜船（ハーリー）レースと出店でにぎわう、ゴールデンウィーク恒例のお祭り。",
     url: "https://go-go-okinawa.com/3367/"
+  },
+  {
+    id: "teda-lantern-night-2026",
+    title: "てだこランタンナイト2026",
+    start: "2026-12-05", end: "2026-12-05",
+    status: "confirmed",
+    area: "中部", city: "浦添市", venue: "浦添城跡 浦添ようどれ前芝生広場（雨天時は浦添市多目的屋内運動場）",
+    price: "無料",
+    tags: ["祭り", "体験"],
+    summary: "スカイランタン打ち上げやステージ、キッチンカーが集まる夜のイベント（入場無料、ランタンは有料）。",
+    url: "https://yeg-tedakolantern.com/"
   }
 ];
