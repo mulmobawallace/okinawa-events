@@ -242,15 +242,14 @@ window.EVENTS = [
     id: "kaiensai-2027",
     lat: 26.28132, lng: 127.73509,
     title: "第24回 琉球海炎祭2027",
-    start: "2027-04-10", end: "2027-04-10",
-    dateText: "4月の土曜日（予定）",
-    status: "tentative",
-    area: "中部", city: "宜野湾市", venue: "ぎのわん海浜公園 トロピカルビーチ",
+    start: "2027-04-17", end: "2027-04-17",
+    status: "confirmed",
+    area: "中部", city: "宜野湾市", venue: "ぎのわん海浜公園（プリンス ぎのわん トロピカルビーチ）",
     price: "有料",
     age: "大きな音が苦手な子はイヤーマフがあると安心",
     tags: ["花火"],
-    summary: "日本一早い夏の花火大会。音楽とシンクロした花火は迫力満点。",
-    url: "https://go-go-okinawa.com/3367/"
+    summary: "日本一早い夏の花火大会。音楽とシンクロした花火は迫力満点。15時開場・19時開演予定、チケット詳細は後日発表。",
+    url: "https://ryukyu-kaiensai.com/"
   },
   {
     id: "shima-zenbu-2027",
@@ -285,5 +284,57 @@ window.EVENTS = [
     tags: ["祭り", "体験"],
     summary: "スカイランタン打ち上げやステージ、キッチンカーが集まる夜のイベント（入場無料、ランタンは有料）。",
     url: "https://yeg-tedakolantern.com/"
+  },
+  {
+    id: "ryukyu-lantern-murasakimura-2026",
+    lat: 26.40698, lng: 127.71948,
+    title: "琉球ランタンフェスティバル2026-2027",
+    start: "2026-12-01", end: "2027-03-31",
+    status: "confirmed",
+    area: "中部", city: "読谷村", venue: "体験王国むら咲むら",
+    price: "有料",
+    age: "未就学児は無料（小学生・中高生は子ども料金）",
+    tags: ["イルミネーション", "伝統文化"],
+    summary: "琉球の街並みを再現したテーマパークがランタンの灯りに包まれる夜のイベント。開催は17:30〜22:00。",
+    url: "https://murasakimura.com/"
+  },
+  {
+    id: "kodomo-sports-fes-2026",
+    lat: 26.28132, lng: 127.73509,
+    title: "こどもスポーツフェスティバル2026",
+    start: "2026-12-13", end: "2026-12-13",
+    status: "confirmed",
+    area: "中部", city: "宜野湾市", venue: "ユニオンですからドーム宜野湾",
+    price: "要確認",
+    age: "主に4歳〜小学3年生（未就学児も参加可）",
+    tags: ["スポーツ", "体験"],
+    summary: "いろいろな運動遊びやスポーツを体験できる子ども向けのイベント（10〜17時）。",
+    url: "https://kodomo.kenkou-island.com/"
+  },
+  {
+    id: "ehon-world-okinawa-2026",
+    lat: 26.18703, lng: 127.68121,
+    title: "絵本ワールドinおきなわ2026",
+    start: "2026-12-19", end: "2026-12-20",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "おきなわ工芸の杜",
+    price: "一部有料",
+    age: "入場無料。ワークショップの一部は有料・事前申込あり",
+    tags: ["体験"],
+    summary: "絵本の読み聞かせやトーク、工作ワークショップが楽しめる親子向けイベント（10:00〜16:30）。",
+    url: "https://happy-mama-yyy.com/lp/ehon-world-in-okinawa2026/"
+  },
+  {
+    id: "bios-shogatsu-2027",
+    lat: 26.42143, lng: 127.79575,
+    title: "ビオスの丘 お正月あそび（凧揚げ・凧作り・昔のおもちゃ）",
+    start: "2026-12-31", end: "2027-01-03",
+    status: "confirmed",
+    area: "中部", city: "うるま市", venue: "ビオスの丘",
+    price: "有料",
+    age: "入園料が必要（小人は4歳〜小学生）。凧揚げ・おもちゃ遊びは無料、凧作りは1,000円",
+    tags: ["伝統文化", "体験"],
+    summary: "凧揚げや凧作り、懐かしいおもちゃ遊びができるお正月限定イベント。12/12〜1/11は年末年始の花の展示も。",
+    url: "https://www.bios-hill.co.jp/19441/"
   }
 ];
