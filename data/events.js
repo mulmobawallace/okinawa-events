@@ -336,5 +336,17 @@ window.EVENTS = [
     tags: ["伝統文化", "体験"],
     summary: "凧揚げや凧作り、懐かしいおもちゃ遊びができるお正月限定イベント。12/12〜1/11は年末年始の花の展示も。",
     url: "https://www.bios-hill.co.jp/19441/"
+  },
+  {
+    id: "nishihara-hatagashira-2026",
+    title: "西原町旗頭グランプリ2026（西原さわふじマルシェ）",
+    start: "2026-12-13", end: "2026-12-13",
+    dateText: "12月13日(日) 16時〜19時（雨天中止）",
+    status: "confirmed",
+    area: "中部", city: "西原町", venue: "西原さわふじマルシェ（詳細は公式で確認）",
+    price: "要確認",
+    tags: ["祭り", "伝統文化"],
+    summary: "西原町の旗頭（はたがしら）グランプリ。西原さわふじマルシェ会場で開催（西原町観光まちづくり協会のInstagramより）。",
+    url: "https://www.instagram.com/nishihara_okinawa/"
   }
 ];
