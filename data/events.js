@@ -410,5 +410,41 @@ window.EVENTS = [
     tags: ["伝統文化", "体験"],
     summary: "歴史ガイドの解説を聞きながら、浦添グスクから首里城まで新春の歴史の道を歩く（8:15〜12:15）。",
     url: "https://www.city.urasoe.lg.jp/doc/2026120200036/"
+  },
+  {
+    id: "urasoe-shokugyo-taiken-2027",
+    title: "職業体験イベント（浦添市・浦添市教育委員会 後援）",
+    start: "2027-01-16", end: "2027-01-16",
+    status: "confirmed",
+    area: "中部", city: "浦添市", venue: "アイム・ユニバースてだこホール 市民交流室",
+    price: "無料",
+    age: "小学4〜6年生。事前予約制",
+    tags: ["体験"],
+    summary: "いろいろな仕事を体験できる小学生向けのイベント（13:00〜15:55）。申し込みは浦添市の投稿にあるフォームから。",
+    url: "https://www.instagram.com/urasoecity/p/DgeKs5th7z0/"
+  },
+  {
+    id: "kimutaka-ryujin-mix-2027",
+    title: "〜劇場版〜 KIMUTAKA-RYUJIN mix",
+    start: "2027-01-30", end: "2027-01-30",
+    status: "confirmed",
+    area: "中部", city: "うるま市", venue: "うるま市石川会館",
+    price: "有料",
+    age: "S席4,500円・一般席3,500円・高校生以下2,500円",
+    tags: ["伝統文化"],
+    summary: "うるま市の中高生が演じる「肝高の阿麻和利」ともう1チームによる合同ステージ。13時と18時の2回公演。",
+    url: "https://www.instagram.com/ryujin_0909/p/Dek5U1BGIjN/"
+  },
+  {
+    id: "kimutaka-sotsugyo-2027",
+    title: "現代版組踊「肝高の阿麻和利」卒業公演2027",
+    start: "2027-03-13", end: "2027-03-14",
+    status: "confirmed",
+    area: "中部", city: "うるま市", venue: "うるま市民芸術劇場 響ホール",
+    price: "有料",
+    age: "大人3,000円・高校生以下2,000円。未就学児はひざの上なら無料。全席指定",
+    tags: ["伝統文化"],
+    summary: "うるま市の中高生が演じる現代版組踊の卒業公演。2日間で4回公演（3/14夜の回は完売）。",
+    url: "https://www.instagram.com/kimutaka_no_amawari/p/DgbtTpVN5qi/"
   }
 ];
