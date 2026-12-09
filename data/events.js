@@ -348,5 +348,31 @@ window.EVENTS = [
     tags: ["祭り", "伝統文化"],
     summary: "西原町の旗頭（はたがしら）グランプリ。西原さわふじマルシェ会場で開催（西原町観光まちづくり協会のInstagramより）。",
     url: "https://www.instagram.com/nishihara_okinawa/"
+  },
+  {
+    id: "kodomonokuni-kuina-2026",
+    lat: 26.32698, lng: 127.8026,
+    title: "ヤンバルクイナとっておき観察デー",
+    start: "2026-12-20", end: "2026-12-20",
+    status: "confirmed",
+    area: "中部", city: "沖縄市", venue: "沖縄こどもの国 鳥舎（琉球弧エリア）",
+    price: "一部有料",
+    age: "参加無料（入園料は別。12/19〜31は特別料金で、中学生以下は無料・保護者同伴）",
+    tags: ["動物", "体験"],
+    summary: "クイズラリーに参加するとヤンバルクイナの限定公開を観察できる（13〜16時、15時から特別ガイド）。",
+    url: "https://www.okzm.jp/event/5500/"
+  },
+  {
+    id: "kodomonokuni-xmas-zoo-2026",
+    lat: 26.32698, lng: 127.8026,
+    title: "動物たちへメリークリスマZoo",
+    start: "2026-12-25", end: "2026-12-25",
+    status: "confirmed",
+    area: "中部", city: "沖縄市", venue: "沖縄こどもの国 動物センターZOOスクールほか",
+    price: "一部有料",
+    age: "プレゼント作りは500円・各回定員10名で要申込。獣舎でのプレゼントは無料で誰でも参加可（入園料は別）",
+    tags: ["動物", "体験"],
+    summary: "動物たちへのクリスマスプレゼントを作ったり、獣舎で動物に贈る様子を見たりできるクリスマス企画。",
+    url: "https://www.okzm.jp/event/5502/"
   }
 ];
