@@ -374,5 +374,41 @@ window.EVENTS = [
     tags: ["動物", "体験"],
     summary: "動物たちへのクリスマスプレゼントを作ったり、獣舎で動物に贈る様子を見たりできるクリスマス企画。",
     url: "https://www.okzm.jp/event/5502/"
+  },
+  {
+    id: "itoman-peaceful-illumi-2026",
+    lat: 26.1303, lng: 127.65136,
+    title: "糸満ピースフルイルミネーション2026 〜光の王国〜",
+    start: "2026-12-05", end: "2027-01-11",
+    status: "confirmed",
+    area: "南部", city: "糸満市", venue: "美々ビーチいとまん",
+    price: "有料",
+    age: "子ども料金は4歳〜中学生（当日500円・前売り300円）",
+    tags: ["イルミネーション", "祭り"],
+    summary: "「琉球」がテーマのビーチのイルミネーション（18〜22時）。期間中はクリスマスイベントや大晦日のカウントダウンも。",
+    url: "https://www.instagram.com/itoman_peaceful_hikarinosekai/p/DfoTYSXg86v/"
+  },
+  {
+    id: "urasoe-kouki-festival-2026",
+    title: "KOUKI FESTIVAL2026〜大きなクリスマスパーティー〜",
+    start: "2026-12-19", end: "2026-12-19",
+    status: "confirmed",
+    area: "中部", city: "浦添市", venue: "経塚公園",
+    price: "要確認",
+    tags: ["祭り"],
+    summary: "子どもも大人も楽しめる公園のクリスマスパーティー（正午〜15時、雨天中止）。",
+    url: "https://www.city.urasoe.lg.jp/doc/2026112600073/"
+  },
+  {
+    id: "urasoe-shinshun-rekishinomichi-2027",
+    title: "新春の歴史の道を歩く（浦添グスク〜首里城）",
+    start: "2027-01-03", end: "2027-01-03",
+    status: "confirmed",
+    area: "中部", city: "浦添市", venue: "集合：浦添グスク・ようどれ館 駐車場",
+    price: "有料",
+    age: "参加料500円（大人・子ども）。定員50人・要申込（12/24 17時締切）",
+    tags: ["伝統文化", "体験"],
+    summary: "歴史ガイドの解説を聞きながら、浦添グスクから首里城まで新春の歴史の道を歩く（8:15〜12:15）。",
+    url: "https://www.city.urasoe.lg.jp/doc/2026120200036/"
   }
 ];
