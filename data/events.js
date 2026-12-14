@@ -55,6 +55,7 @@ window.EVENTS = [
   },
   {
     id: "jica-festival-2026",
+    lat: 26.23841, lng: 127.72912,
     title: "おきなわ国際協力・交流フェスティバル2026",
     start: "2026-11-15", end: "2026-11-15",
     status: "confirmed",
@@ -339,15 +340,15 @@ window.EVENTS = [
   },
   {
     id: "nishihara-hatagashira-2026",
-    title: "西原町旗頭グランプリ2026（西原さわふじマルシェ）",
+    title: "【中止】西原町旗頭グランプリ2026（西原さわふじマルシェ）",
     start: "2026-12-13", end: "2026-12-13",
     dateText: "12月13日(日) 16時〜19時（雨天中止）",
     status: "confirmed",
     area: "中部", city: "西原町", venue: "西原さわふじマルシェ（詳細は公式で確認）",
     price: "要確認",
     tags: ["祭り", "伝統文化"],
-    summary: "西原町の旗頭（はたがしら）グランプリ。西原さわふじマルシェ会場で開催（西原町観光まちづくり協会のInstagramより）。",
-    url: "https://www.instagram.com/nishihara_okinawa/"
+    summary: "雨の予報のため中止になりました。当日は西原さわふじマルシェ内の西原劇場で、旗頭の頭の部分（トゥールー）が展示されました。",
+    url: "https://www.instagram.com/nishihara_okinawa/p/Dg1Zx3NIIfU/"
   },
   {
     id: "kodomonokuni-kuina-2026",
@@ -446,5 +447,42 @@ window.EVENTS = [
     tags: ["伝統文化"],
     summary: "うるま市の中高生が演じる現代版組踊の卒業公演。2日間で4回公演（3/14夜の回は完売）。",
     url: "https://www.instagram.com/kimutaka_no_amawari/p/DgbtTpVN5qi/"
+  },
+  {
+    id: "urasoe-esports-gomi-2026",
+    lat: 26.24844, lng: 127.72203,
+    title: "eスポGOMI with 琉球コラソン 浦添ファイナル",
+    start: "2026-12-20", end: "2026-12-20",
+    status: "confirmed",
+    area: "中部", city: "浦添市", venue: "浦添市社会福祉センター 大研修室",
+    price: "無料",
+    age: "参加者募集中（申し込み方法は詳細ページで確認）",
+    tags: ["スポーツ", "体験"],
+    summary: "ごみ拾いでポイントを競い、「ぷよぷよ」のeスポーツ対戦も楽しめるイベント（10:30〜13:30）。主催は琉球コラソン。",
+    url: "https://www.instagram.com/urasoecity/p/DgwI14WlbVA/"
+  },
+  {
+    id: "jica-shinshun-sports-2027",
+    lat: 26.23841, lng: 127.72912,
+    title: "2027 新春スポーツ交流会",
+    start: "2027-01-24", end: "2027-01-24",
+    status: "confirmed",
+    area: "中部", city: "浦添市", venue: "JICA沖縄センター 体育館",
+    price: "有料",
+    age: "子ども（4歳〜中学生）500円。中学生以下は保護者同伴。要申込",
+    tags: ["スポーツ", "国際交流"],
+    summary: "大人も子どもも外国の人も一緒に楽しむミニ運動会（10:30〜正午）。体育館シューズを持参。",
+    url: "https://www.instagram.com/urasoecity/p/DgzP91aMoqr/"
+  },
+  {
+    id: "higashikaigan-yachimun-2027",
+    title: "第5回 東海岸やちむん市",
+    start: "2027-01-31", end: "2027-01-31",
+    status: "confirmed",
+    area: "中部", city: "西原町", venue: "西原さわふじマルシェ",
+    price: "要確認",
+    tags: ["伝統文化"],
+    summary: "西原・与那原・中城・北中城の12の窯元が集まるやちむん（焼き物）の市（11〜16時）。キッチンカーや抽選会も。",
+    url: "https://www.instagram.com/nishihara_okinawa/p/DgotrozoZMd/"
   }
 ];
