@@ -860,5 +860,55 @@ window.EVENTS = [
     tags: ["体験"],
     summary: "クリスマスのバルーン飾りで記念写真が撮れるフォトスタンド。12/27は12:00からグリーティング、13:30の撤収時に飾りのバルーンをプレゼント。",
     url: "https://toyosaki.iias.jp/event/detail/157"
+  },
+  {
+    id: "ashibinaa-jsdf-xmas-concert-2026",
+    lat: 26.15812, lng: 127.65518,
+    title: "陸上自衛隊第15音楽隊クリスマスコンサート（あしびなー）",
+    start: "2026-12-19", end: "2026-12-19",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "沖縄アウトレットモール あしびなー あしびなー広場",
+    price: "無料",
+    tags: ["体験"],
+    summary: "陸上自衛隊第15音楽隊による吹奏楽のクリスマスコンサート（15:40〜）。",
+    url: "https://www.ashibinaa.com/news_detail.html?code=1970"
+  },
+  {
+    id: "ashibinaa-santa-2026",
+    lat: 26.15812, lng: 127.65518,
+    title: "サンタクロースがやってくる！（あしびなー）",
+    start: "2026-12-20", end: "2026-12-20",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "沖縄アウトレットモール あしびなー 館内各所",
+    price: "無料",
+    age: "お菓子は小学生以下の子どもが対象",
+    tags: ["体験"],
+    summary: "館内をまわるサンタさんを見つけよう。会えたらお菓子がもらえるかも（15:00・16:00・17:00からの3回）。",
+    url: "https://www.ashibinaa.com/news_detail.html?code=1980"
+  },
+  {
+    id: "ashibinaa-rujigaku-2026",
+    lat: 26.15812, lng: 127.65518,
+    title: "音を奏で、歴史を繋ぐ「路次楽」（あしびなー）",
+    start: "2026-12-27", end: "2026-12-27",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "沖縄アウトレットモール あしびなー 館内",
+    price: "無料",
+    tags: ["伝統文化"],
+    summary: "琉球王国の宮廷音楽「路次楽（るじがく）」の行列が館内を練り歩く（14:00〜・16:00〜）。",
+    url: "https://www.ashibinaa.com/news_detail.html?code=1968"
+  },
+  {
+    id: "okinawa-kingyo-yukingyo-2026",
+    lat: 26.15812, lng: 127.65518,
+    title: "沖縄金魚ミュージアム 冬の企画展「YUKINGYO」",
+    start: "2026-12-12", end: "2027-02-28",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "沖縄金魚ミュージアム（あしびなー内）",
+    price: "有料",
+    age: "大人1,500円、小・中・高校生800円、幼児以下無料",
+    tags: ["動物"],
+    summary: "館内に雪が舞う演出の中を色とりどりの金魚が泳ぐ冬の企画展（11:00〜19:00、最終入場18:30）。",
+    url: "https://www.ashibinaa.com/news_detail.html?code=2041"
   }
 ];
