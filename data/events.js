@@ -799,5 +799,66 @@ window.EVENTS = [
     tags: ["体験"],
     summary: "クリスマスの歌のライブ（11:00〜・15:00〜の2回）。観覧無料。",
     url: "https://www.aeon-ryukyu.jp/event/"
+  },
+  {
+    id: "iias-happy-dream-circus-2026",
+    lat: 26.157272, lng: 127.651207,
+    title: "ハッピードリームサーカス 沖縄公演",
+    start: "2026-12-18", end: "2027-03-07",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "イーアス沖縄豊崎 大テント特設会場",
+    price: "要確認",
+    tags: ["体験"],
+    summary: "イーアス沖縄豊崎の大テントで行われるサーカス公演。料金や公演時間は主催の案内で確認。",
+    url: "https://toyosaki.iias.jp/event/detail/159"
+  },
+  {
+    id: "iias-uchiage-hanabi-2026-12",
+    lat: 26.157272, lng: 127.651207,
+    title: "イーアス沖縄豊崎 季節はずれの打ち上げ花火",
+    start: "2026-12-18", end: "2026-12-20",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "イーアス沖縄豊崎（ビーチサイド店舗からの鑑賞がおすすめ）",
+    price: "無料",
+    tags: ["花火"],
+    summary: "冬の夜に約180秒の打ち上げ花火（各日18:30〜）。雨天時は中止の場合あり。",
+    url: "https://toyosaki.iias.jp/event/detail/150"
+  },
+  {
+    id: "iias-hoshizora-2026-12",
+    lat: 26.157272, lng: 127.651207,
+    title: "星空観測「冬の星座たちとあそぼう」（イーアス沖縄豊崎）",
+    start: "2026-12-19", end: "2026-12-19",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "DMMかりゆし水族館 裏 芝生エリア",
+    price: "有料",
+    age: "参加費1,500円（イーアス沖縄豊崎の公式LINE登録で200円引き）。当日受付18時〜",
+    tags: ["体験"],
+    summary: "望遠鏡で土星や月を見たり、星空エンターテイナーの解説で冬の星座を探したりする星空観測（19:00〜20:00）。",
+    url: "https://toyosaki.iias.jp/event/detail/151"
+  },
+  {
+    id: "iias-monchhichi-greeting-2026-12",
+    lat: 26.157272, lng: 127.651207,
+    title: "モンチッチ グリーティング（イーアス沖縄豊崎）",
+    start: "2026-12-19", end: "2026-12-20",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "イーアス沖縄豊崎 館内各所",
+    price: "無料",
+    tags: ["体験"],
+    summary: "モンチッチくんとモンチッチちゃんが館内にやってくる（各日14:00〜・16:00〜）。",
+    url: "https://toyosaki.iias.jp/event/detail/151"
+  },
+  {
+    id: "iias-balloon-photo-2026-12",
+    lat: 26.157272, lng: 127.651207,
+    title: "バルーンフォトスタンド（イーアス沖縄豊崎）",
+    start: "2026-12-13", end: "2026-12-27",
+    status: "confirmed",
+    area: "南部", city: "豊見城市", venue: "イーアス沖縄豊崎 3F 西松屋前 キッズコーナー近く",
+    price: "無料",
+    tags: ["体験"],
+    summary: "クリスマスのバルーン飾りで記念写真が撮れるフォトスタンド。12/27は12:00からグリーティング、13:30の撤収時に飾りのバルーンをプレゼント。",
+    url: "https://toyosaki.iias.jp/event/detail/157"
   }
 ];
