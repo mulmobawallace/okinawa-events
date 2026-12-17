@@ -544,5 +544,101 @@ window.EVENTS = [
     tags: ["花", "体験"],
     summary: "本部町と海洋博公園を巡ってポイントを集めると抽選で賞品が当たる周遊イベント。桜まつりや洋蘭博とあわせて楽しめる。",
     url: "https://ryukyushimpo.jp/play/entry-5538204.html"
+  },
+  {
+    id: "yuiyui-kunigami-santa-2026",
+    title: "ゆいゆい国頭にサンタさんがやってくる♪",
+    start: "2026-12-18", end: "2026-12-18",
+    status: "confirmed",
+    area: "北部", city: "国頭村", venue: "道の駅 ゆいゆい国頭 野外ステージ",
+    price: "無料",
+    tags: ["イルミネーション", "体験"],
+    summary: "サンタさんが子どもたちにお菓子をプレゼント。キッズダンスやクイズ大会、ナイトバブルショー、イルミネーション点灯式も（16:30〜）。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/Dg_5U6pk1L_/"
+  },
+  {
+    id: "kukuru-itoman-xmas-2026",
+    lat: 26.123459, lng: 127.665543,
+    title: "くくるの Happy Christmas",
+    start: "2026-12-19", end: "2026-12-20",
+    status: "confirmed",
+    area: "南部", city: "糸満市", venue: "くくる糸満（糸満市観光文化交流拠点施設）",
+    price: "要確認",
+    tags: ["体験"],
+    summary: "クリスマス工作やわたあめ作り体験、ふわふわ遊具、キッチンカーなど、子どもが楽しめるクリスマスイベント。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/Dg_woZpk4iY/"
+  },
+  {
+    id: "snowdome-workshop-naha-2026",
+    title: "スノードーム工作体験",
+    start: "2026-12-19", end: "2026-12-20",
+    status: "confirmed",
+    area: "那覇", city: "那覇市", venue: "コジマ×ビックカメラ那覇店／ベスト電器 イオン那覇店1F",
+    price: "要確認",
+    tags: ["体験"],
+    summary: "世界に1つだけのスノードームを作る工作体験。那覇市内の2つの家電店で開催。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/Dg_x4Uak-LI/"
+  },
+  {
+    id: "okinawa-kendama-challenge-2026",
+    lat: 26.203207, lng: 127.674484,
+    title: "沖縄けん玉チャレンジ",
+    start: "2026-12-20", end: "2026-12-20",
+    status: "confirmed",
+    area: "那覇", city: "那覇市", venue: "沖縄県立武道館 第1錬成道場（奥武山公園内）",
+    price: "要確認",
+    tags: ["体験", "スポーツ"],
+    summary: "世界で活躍するけん玉プレーヤーのパフォーマンスが見られ、プロから技を教えてもらえるけん玉イベント（13:00〜16:00）。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/Dg_4MqoE1UD/"
+  },
+  {
+    id: "nishihara-library-eigakai-2026-12",
+    lat: 26.221214, lng: 127.759964,
+    title: "えいが会『マリーとくるみ割り人形』",
+    start: "2026-12-20", end: "2026-12-20",
+    status: "confirmed",
+    area: "中部", city: "西原町", venue: "西原町立図書館",
+    price: "要確認",
+    tags: ["体験"],
+    summary: "西原町立図書館での映画会。クリスマスにぴったりの『マリーとくるみ割り人形』を上映。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/Dg_5uDpE7fM/"
+  },
+  {
+    id: "nagonova-tankyu-xmas-2026",
+    lat: 26.605425, lng: 127.971848,
+    title: "やんばるの森と、せかいの冬と。ちいさな探究クリスマス",
+    start: "2026-12-20", end: "2026-12-20",
+    status: "confirmed",
+    area: "北部", city: "名護市", venue: "nagonova（マルシェ「ゆらりあちね〜」内）",
+    price: "有料",
+    age: "未就学児〜中学生（未就学児は保護者同伴）。参加費300円、当日先着50名・予約不要",
+    tags: ["体験"],
+    summary: "やんばるの森と世界の冬をテーマにした子ども向けの探究ワークショップ（12:00〜15:00、材料がなくなり次第終了）。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/Dg_ywL6k083/"
+  },
+  {
+    id: "junkudo-yosekikase-2026-12",
+    lat: 26.21859, lng: 127.686211,
+    title: "うちなー落語家 北山亭メンソーレの「よせきかせ」",
+    start: "2026-12-20", end: "2026-12-20",
+    status: "confirmed",
+    area: "那覇", city: "那覇市", venue: "ジュンク堂書店那覇店 3F キッズランド",
+    price: "要確認",
+    tags: ["伝統文化"],
+    summary: "書店のキッズランドで開かれる、うちなー落語家・北山亭メンソーレさんの「よせきかせ」。くわしい内容は主催の案内で確認。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/Dg_zstGE5MP/"
+  },
+  {
+    id: "odoru-kaihoku-vol5-2026",
+    lat: 26.239895, lng: 127.684265,
+    title: "おどる解放区 vol.5",
+    start: "2026-12-20", end: "2026-12-20",
+    status: "confirmed",
+    area: "那覇", city: "那覇市", venue: "那覇市曙公園",
+    price: "要確認",
+    age: "年齢制限なし・小さな子ども連れも可。要事前申込",
+    tags: ["体験"],
+    summary: "初心者歓迎の参加型ダンスイベント。今回はコンテンポラリーダンスの木皮成さんが講師。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/Dg_0Gp3E1CP/"
   }
 ];
