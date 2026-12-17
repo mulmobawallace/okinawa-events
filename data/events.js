@@ -249,8 +249,8 @@ window.EVENTS = [
     price: "有料",
     age: "大きな音が苦手な子はイヤーマフがあると安心",
     tags: ["花火"],
-    summary: "日本一早い夏の花火大会。音楽とシンクロした花火は迫力満点。15時開場・19時開演予定、チケット詳細は後日発表。",
-    url: "https://ryukyu-kaiensai.com/"
+    summary: "日本一早い夏の花火大会。約1万発の花火が音楽とシンクロ。15時開場・19時開演予定。チケットは12/25から早割先行、1/16から一般発売。",
+    url: "https://ryukyushimpo.jp/prtimes/entry-5634385.html"
   },
   {
     id: "shima-zenbu-2027",
@@ -386,7 +386,7 @@ window.EVENTS = [
     price: "有料",
     age: "子ども料金は4歳〜中学生（当日500円・前売り300円）",
     tags: ["イルミネーション", "祭り"],
-    summary: "「琉球」がテーマのビーチのイルミネーション（18〜22時）。期間中はクリスマスイベントや大晦日のカウントダウンも。",
+    summary: "「琉球」がテーマのビーチのイルミネーション（18〜22時、12/24・25は24時まで）。光の謎解き（子ども200円）やクリスマスの抽選会、大晦日のカウントダウンも。",
     url: "https://www.instagram.com/itoman_peaceful_hikarinosekai/p/DfoTYSXg86v/"
   },
   {
@@ -484,5 +484,65 @@ window.EVENTS = [
     tags: ["伝統文化"],
     summary: "西原・与那原・中城・北中城の12の窯元が集まるやちむん（焼き物）の市（11〜16時）。キッチンカーや抽選会も。",
     url: "https://www.instagram.com/nishihara_okinawa/p/DgotrozoZMd/"
+  },
+  {
+    id: "urasoe-shiyakusho-kanshasai-2026",
+    lat: 26.24617, lng: 127.72253,
+    title: "浦添市役所通り会 大感謝祭＆チャリティーフリーマーケット",
+    start: "2026-12-19", end: "2026-12-19",
+    status: "confirmed",
+    area: "中部", city: "浦添市", venue: "浦添市役所 中央広場",
+    price: "要確認",
+    tags: ["祭り", "体験"],
+    summary: "ステージや飲食ブース、70店以上のフリーマーケット、抽選会のほか、働く車の体験会もある（10〜17時）。",
+    url: "https://www.instagram.com/urasoecity/p/Dg6OSGbhnpI/"
+  },
+  {
+    id: "job-kids-okinawa-2026-12",
+    lat: 26.31237, lng: 127.89666,
+    title: "ジョブキッズ沖縄（子どもの職業体験イベント）",
+    start: "2026-12-19", end: "2026-12-20",
+    status: "confirmed",
+    area: "中部", city: "うるま市", venue: "うるま市きむたかホール",
+    price: "一部有料",
+    age: "有料ブース・無料ブースあり。くわしい内容は主催の投稿で確認",
+    tags: ["体験"],
+    summary: "県内の事業者が出店し、飲食・美容・重機などいろいろな仕事を子どもが体験できるイベント。",
+    url: "https://www.instagram.com/job_kids_okinawa/p/Dg98qQEB9DJ/"
+  },
+  {
+    id: "meguriba-nishihara-2027",
+    title: "めぐりば！Vol.1（親子で楽しめるイベント）",
+    start: "2027-01-11", end: "2027-01-11",
+    status: "confirmed",
+    area: "中部", city: "西原町", venue: "西原さわふじマルシェ",
+    price: "無料",
+    age: "入場無料。託児スペースあり",
+    tags: ["祭り", "体験"],
+    summary: "西原さわふじマルシェで開かれる親子向けイベントの第1回。内容は主催の発表で順次公開。",
+    url: "https://www.instagram.com/tane.event_okinawa/reel/Dg96EASystj/"
+  },
+  {
+    id: "kaiyohaku-enjoy-marathon-2027",
+    title: "海洋博公園エンジョイマラソン2027",
+    start: "2027-01-17", end: "2027-01-17",
+    status: "confirmed",
+    area: "北部", city: "本部町", venue: "海洋博公園",
+    price: "有料",
+    age: "子ども（小学生〜高校生）1,000円、未就学児は無料（保護者同伴）。事前申込制で12/18締切、定員1,200人",
+    tags: ["スポーツ"],
+    summary: "家族や友だちと気軽に走れる3.75kmのマラソン。ベビーカーや仮装での参加も多い。",
+    url: "https://ryukyushimpo.jp/play/entry-5538204.html"
+  },
+  {
+    id: "hokubu-kaido-meguri-2027",
+    title: "花咲く春の北部街道巡り2027",
+    start: "2027-01-16", end: "2027-01-31",
+    status: "confirmed",
+    area: "北部", city: "本部町", venue: "本部町内・海洋博公園",
+    price: "無料",
+    tags: ["花", "体験"],
+    summary: "本部町と海洋博公園を巡ってポイントを集めると抽選で賞品が当たる周遊イベント。桜まつりや洋蘭博とあわせて楽しめる。",
+    url: "https://ryukyushimpo.jp/play/entry-5538204.html"
   }
 ];
