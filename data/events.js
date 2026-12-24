@@ -1849,5 +1849,43 @@ window.EVENTS = [
     tags: ["動物", "体験"],
     summary: "学芸員がスマホで撮った生き物の写真と、身近な生き物の撮り方・調べ方を紹介。9:00〜17:00、月曜・祝日と12/29〜1/4は休み。",
     url: "https://www.city.okinawa.okinawa.jp/k063/event/p00040.html"
+  },
+  {
+    id: "ryudai-rika-jikken-2026-12",
+    lat: 26.25065, lng: 127.76981,
+    title: "琉大生による理科実験教室",
+    start: "2026-12-26", end: "2026-12-26",
+    status: "tentative",
+    area: "中部", city: "中城村", venue: "琉球大学 理学部 理系複合棟",
+    price: "無料",
+    age: "申込不要・出入り自由",
+    tags: ["体験"],
+    summary: "教員をめざす琉大生による理科の実験や工作の体験。13:00〜17:00。※公式サイトでは確認できていません。おでかけ前に主催者へご確認ください。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/DhMomFzk5Rq/"
+  },
+  {
+    id: "yomitan-charity-concert-2026-12",
+    lat: 26.39601, lng: 127.74478,
+    title: "熊本地震被災地支援 チャリティーコンサート",
+    start: "2026-12-26", end: "2026-12-26",
+    status: "tentative",
+    area: "中部", city: "読谷村", venue: "読谷村文化センター 鳳ホール",
+    price: "無料",
+    age: "未就学児も入場できる",
+    tags: ["体験"],
+    summary: "歌やピアノ、フルート、打楽器の演奏会。村内の小学校も賛助出演する。13:30開場、14:00開演。※公式サイトでは確認できていません。おでかけ前に主催者へご確認ください。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/DhMc_FEEz2U/"
+  },
+  {
+    id: "iias-snowdome-slime-2026-12",
+    lat: 26.157272, lng: 127.651207,
+    title: "冬の工作体験会 スノードーム作り＆スライム体験（イーアス沖縄豊崎）",
+    start: "2026-12-26", end: "2026-12-27",
+    status: "tentative",
+    area: "南部", city: "豊見城市", venue: "イーアス沖縄豊崎 1F イーアスコート",
+    price: "無料",
+    tags: ["体験"],
+    summary: "スノードーム作りと、スライムのふれあい・作成体験ができる。10:30〜18:30。※公式サイトでは確認できていません。おでかけ前に主催者へご確認ください。",
+    url: "https://www.instagram.com/okinawa_eventmatome/p/DhMuQGqE-K0/"
   }
 ];
